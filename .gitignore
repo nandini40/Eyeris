@@ -1,0 +1,67 @@
+# ============================================================
+#  .gitignore — Mouse-Automation-main
+#  Managed by Antigravity | Rules agreed on 2026-11-28
+# ============================================================
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+*.so
+
+# ----- Virtual Environments -----
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ----- Secrets & Config -----
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.json
+config.local.*
+
+# ----- Logs & Temp -----
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ----- OS Junk -----
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ----- Editor -----
+.vscode/settings.json
+.idea/
+*.iml
+
+# ----- Node (future-proofing) -----
+node_modules/
+
+# ----- Local Databases -----
+*.sqlite
+*.sqlite3
+*.db
